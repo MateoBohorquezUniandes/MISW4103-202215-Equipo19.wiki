@@ -12,7 +12,7 @@
 | Pros                                                                                                                       | Contras                                                                                   |
 |----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
 | Posee una interfaz grafica integrada que permita generar los escenarios mas fácilmente                                     | Su código no es escrito en un lenguaje natural con Cucumber  |
-| Se puede ejecutar escenario por escenario desde la interfaz grafica                                                        |  al estar implicito el patron given when then, no se podría usar con el equipo de negocio para definir las pruebas bajo ejemplo
+| Se puede ejecutar escenario por escenario desde la interfaz grafica                                                        |  Al estar implicito el patron given when then, no se podría usar con el equipo de negocio para definir las pruebas bajo ejemplo
 |  Cypress es una herramienta muy completa para realizar pruebas end to end automáticas sobre un frontal web.
 
                
