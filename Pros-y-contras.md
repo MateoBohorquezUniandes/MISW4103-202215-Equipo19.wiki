@@ -2,7 +2,16 @@
 
 | Pros                                                                                                                       | Contras                                                                                   |
 |----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| Se pueden programar mas de un usuario en el mismo escenario de pruebas                                                     | No posee una interfaz grafica integrada que permita generar los escenarios mas facilmente |
-| Debido a que utiliza el patron Given When Then, parte de su codigo del escenario puede ser usado como documentacion formal | No existe un comando para ejecutar un solo escenario |
+| Se pueden programar mas de un usuario en el mismo escenario de pruebas                                                     | No posee una interfaz grafica integrada que permita generar los escenarios mas fácilmente |
+| Debido a que utiliza el patrón Given When Then, parte de su código del escenario puede ser usado como documentación formal | No existe un comando para ejecutar un solo escenario |
 | Facilidad para implementar los patrones Given When Then y Page object                                                      | Algunas funciones son incompatibles dependiendo del sistema operativo    |
-| La estructura del proyecto nos facilita la localizacion y organizacion de sus componentes                                  |                                                                                           |
+| La estructura del proyecto nos facilita la localización y organización de sus componentes                                  |                                                                                           |
+
+# Pros y contras de Cypress
+
+| Pros                                                                                                                       | Contras                                                                                   |
+|----------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Posee una interfaz grafica integrada que permita generar los escenarios mas fácilmente                                     | Su código no es escrito en un lenguaje natural con Cucumber  |
+| Se puede ejecutar escenario por escenario desde la interfaz grafica                                                        |  |
+|                                                    |   |
+|                             |                                                                                           |
